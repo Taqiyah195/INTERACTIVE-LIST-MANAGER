@@ -1,0 +1,1 @@
+To develop an Interactive List Manager using HTML, CSS, and JavaScript that allows users to dynamically add and remove list items using DOM manipulation methods such as createElement(), append(), and remove() along with event delegation for efficient event handling.
